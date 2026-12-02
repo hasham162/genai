@@ -1,0 +1,2077 @@
+[
+  {
+    "id": "CONV-025A6AD9",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "is this ai",
+        "timestamp": "2026-11-28T17:24:12.940423"
+      }
+    ],
+    "status": "resolved",
+    "latest_ai_decision": "auto_send",
+    "latest_ai_draft": "Thank you for your message! Let me help you with that.",
+    "latest_intent": "price",
+    "created_at": "2026-11-28T17:24:12.940857",
+    "updated_at": "2026-11-28T17:24:12.940872"
+  },
+  {
+    "id": "CONV-6082F88B",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "rawalpindi ki delivery batao",
+        "timestamp": "2026-11-28T17:25:17.790954"
+      }
+    ],
+    "status": "resolved",
+    "latest_ai_decision": "auto_send",
+    "latest_ai_draft": "Thank you for your message! Let me help you with that.",
+    "latest_intent": "delivery",
+    "created_at": "2026-11-28T17:25:17.846417",
+    "updated_at": "2026-11-28T17:25:17.846439"
+  },
+  {
+    "id": "CONV-4A8513A8",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "need large black shirt",
+        "timestamp": "2026-11-28T17:28:22.039310"
+      }
+    ],
+    "status": "escalated",
+    "latest_ai_decision": "auto_send",
+    "latest_ai_draft": "Thank you for your message! Let me help you with that.",
+    "latest_intent": "price",
+    "created_at": "2026-11-28T17:28:22.039889",
+    "updated_at": "2026-11-28T17:28:38.186981",
+    "escalation_reason": "High risk: "
+  },
+  {
+    "id": "CONV-13E7A20C",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "small",
+        "timestamp": "2026-11-28T17:28:46.712271"
+      }
+    ],
+    "status": "resolved",
+    "latest_ai_decision": "auto_send",
+    "latest_ai_draft": "Thank you for your message! Let me help you with that.",
+    "latest_intent": "price",
+    "created_at": "2026-11-28T17:28:46.723041",
+    "updated_at": "2026-11-28T17:28:46.723068"
+  },
+  {
+    "id": "CONV-EFB567F4",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "need green shirt in xl size",
+        "timestamp": "2026-11-28T17:29:50.953193"
+      }
+    ],
+    "status": "resolved",
+    "latest_ai_decision": "auto_send",
+    "latest_ai_draft": "Thank you for your message! Let me help you with that.",
+    "latest_intent": "price",
+    "created_at": "2026-11-28T17:29:50.972058",
+    "updated_at": "2026-11-28T17:29:50.972078"
+  },
+  {
+    "id": "CONV-9E11D4F5",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "formal shirt black large",
+        "timestamp": "2026-11-28T17:30:23.514647"
+      }
+    ],
+    "status": "resolved",
+    "latest_ai_decision": "auto_send",
+    "latest_ai_draft": "Thank you for your message! Let me help you with that.",
+    "latest_intent": "price",
+    "created_at": "2026-11-28T17:30:23.534472",
+    "updated_at": "2026-11-28T17:30:23.534493"
+  },
+  {
+    "id": "CONV-99F76C01",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "medium size",
+        "timestamp": "2026-11-28T17:31:00.054506"
+      }
+    ],
+    "status": "resolved",
+    "latest_ai_decision": "auto_send",
+    "latest_ai_draft": "Thank you for your message! Let me help you with that.",
+    "latest_intent": "price",
+    "created_at": "2026-11-28T17:31:00.083449",
+    "updated_at": "2026-11-28T17:31:00.083485"
+  },
+  {
+    "id": "CONV-09CA5C8D",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "hhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh",
+        "timestamp": "2026-11-28T17:31:10.107192"
+      }
+    ],
+    "status": "resolved",
+    "latest_ai_decision": "auto_send",
+    "latest_ai_draft": "Thank you for your message! Let me help you with that.",
+    "latest_intent": "price",
+    "created_at": "2026-11-28T17:31:10.121859",
+    "updated_at": "2026-11-28T17:31:10.121882"
+  },
+  {
+    "id": "CONV-D642DA25",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "large",
+        "timestamp": "2026-11-28T17:33:19.335908"
+      }
+    ],
+    "status": "resolved",
+    "latest_ai_decision": "auto_send",
+    "latest_ai_draft": "Thank you for your message! Let me help you with that.",
+    "latest_intent": "price",
+    "created_at": "2026-11-28T17:33:19.336525",
+    "updated_at": "2026-11-28T17:33:19.336548"
+  },
+  {
+    "id": "CONV-34E5167D",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "large black shirt",
+        "timestamp": "2026-11-28T17:33:27.449893"
+      }
+    ],
+    "status": "resolved",
+    "latest_ai_decision": "auto_send",
+    "latest_ai_draft": "Thank you for your message! Let me help you with that.",
+    "latest_intent": "price",
+    "created_at": "2026-11-28T17:33:27.468713",
+    "updated_at": "2026-11-28T17:33:27.468743"
+  },
+  {
+    "id": "CONV-1978B9BB",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "45 medium white formal ",
+        "timestamp": "2026-11-28T17:33:44.988793"
+      }
+    ],
+    "status": "resolved",
+    "latest_ai_decision": "auto_send",
+    "latest_ai_draft": "Thank you for your message! Let me help you with that.",
+    "latest_intent": "price",
+    "created_at": "2026-11-28T17:33:45.012694",
+    "updated_at": "2026-11-28T17:33:45.012725"
+  },
+  {
+    "id": "CONV-D2497B02",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "black shirt hai large mein?",
+        "timestamp": "2026-11-28T17:34:31.625975"
+      }
+    ],
+    "status": "resolved",
+    "latest_ai_decision": "auto_send",
+    "latest_ai_draft": "Thank you for your message! Let me help you with that.",
+    "latest_intent": "availability",
+    "created_at": "2026-11-28T17:34:31.626767",
+    "updated_at": "2026-11-28T17:34:31.626784"
+  },
+  {
+    "id": "CONV-56288098",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "white shirt hai large mein?",
+        "timestamp": "2026-11-28T17:34:48.624467"
+      }
+    ],
+    "status": "resolved",
+    "latest_ai_decision": "auto_send",
+    "latest_ai_draft": "Thank you for your message! Let me help you with that.",
+    "latest_intent": "availability",
+    "created_at": "2026-11-28T17:34:48.644436",
+    "updated_at": "2026-11-28T17:34:48.644456"
+  },
+  {
+    "id": "CONV-9F716DB6",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "2 black shirts M chahiye Islamabad mein",
+        "timestamp": "2026-11-30T09:09:09.587782"
+      }
+    ],
+    "status": "resolved",
+    "latest_ai_decision": "auto_send",
+    "latest_ai_draft": "Thank you for your message! Let me help you with that.",
+    "latest_intent": "availability",
+    "created_at": "2026-11-30T09:09:09.605513",
+    "updated_at": "2026-11-30T09:09:09.605541"
+  },
+  {
+    "id": "CONV-6FB1A623",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "2 white shirt",
+        "timestamp": "2026-11-30T09:11:03.722307"
+      }
+    ],
+    "status": "resolved",
+    "latest_ai_decision": "auto_send",
+    "latest_ai_draft": "Thank you for your message! Let me help you with that.",
+    "latest_intent": "price",
+    "created_at": "2026-11-30T09:11:03.722964",
+    "updated_at": "2026-11-30T09:11:03.722982"
+  },
+  {
+    "id": "CONV-97F9D136",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "karachi how much delivery",
+        "timestamp": "2026-11-30T09:12:01.773886"
+      }
+    ],
+    "status": "resolved",
+    "latest_ai_decision": "auto_send",
+    "latest_ai_draft": "Thank you for your message! Let me help you with that.",
+    "latest_intent": "delivery",
+    "created_at": "2026-11-30T09:12:01.793044",
+    "updated_at": "2026-11-30T09:12:01.793067"
+  },
+  {
+    "id": "CONV-547AAA95",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "penchod",
+        "timestamp": "2026-11-30T10:00:10.168984"
+      }
+    ],
+    "status": "resolved",
+    "latest_ai_decision": "auto_send",
+    "latest_ai_draft": "Thank you for your message! Let me help you with that.",
+    "latest_intent": "price",
+    "created_at": "2026-11-30T10:00:10.169603",
+    "updated_at": "2026-11-30T10:00:10.169618"
+  },
+  {
+    "id": "CONV-48FBD92B",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "• \"bhai black wali shirt M available hai?\"",
+        "timestamp": "2026-12-01T17:09:32.427446"
+      }
+    ],
+    "status": "resolved",
+    "latest_ai_decision": "auto_send",
+    "latest_ai_draft": "Thank you for your message! Let me help you with that.",
+    "latest_intent": "availability",
+    "created_at": "2026-12-01T17:09:32.428042",
+    "updated_at": "2026-12-01T17:09:32.428057"
+  },
+  {
+    "id": "CONV-14BD4DBC",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "pindi ki delivery kitni hai",
+        "timestamp": "2026-12-01T17:10:07.132000"
+      }
+    ],
+    "status": "resolved",
+    "latest_ai_decision": "auto_send",
+    "latest_ai_draft": "Thank you for your message! Let me help you with that.",
+    "latest_intent": "price",
+    "created_at": "2026-12-01T17:10:07.149637",
+    "updated_at": "2026-12-01T17:10:07.149658"
+  },
+  {
+    "id": "CONV-688C6CC3",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "rawalpindi ki delivery kitni hai",
+        "timestamp": "2026-12-01T17:10:24.999465"
+      }
+    ],
+    "status": "resolved",
+    "latest_ai_decision": "auto_send",
+    "latest_ai_draft": "Thank you for your message! Let me help you with that.",
+    "latest_intent": "price",
+    "created_at": "2026-12-01T17:10:25.014508",
+    "updated_at": "2026-12-01T17:10:25.014529"
+  },
+  {
+    "id": "CONV-85C5672A",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "pindi ki delivery kitni hai",
+        "timestamp": "2026-12-01T17:10:43.476895"
+      }
+    ],
+    "status": "resolved",
+    "latest_ai_decision": "auto_send",
+    "latest_ai_draft": "Thank you for your message! Let me help you with that.",
+    "latest_intent": "price",
+    "created_at": "2026-12-01T17:10:43.492471",
+    "updated_at": "2026-12-01T17:10:43.492492"
+  },
+  {
+    "id": "CONV-5B63931F",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "4 white shawl hain?",
+        "timestamp": "2026-12-01T17:11:13.914564"
+      }
+    ],
+    "status": "resolved",
+    "latest_ai_decision": "auto_send",
+    "latest_ai_draft": "Thank you for your message! Let me help you with that.",
+    "latest_intent": "availability",
+    "created_at": "2026-12-01T17:11:13.933346",
+    "updated_at": "2026-12-01T17:11:13.933360"
+  },
+  {
+    "id": "CONV-EFDCFFE6",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "black",
+        "timestamp": "2026-12-01T17:12:10.795878"
+      }
+    ],
+    "status": "resolved",
+    "latest_ai_decision": "auto_send",
+    "latest_ai_draft": "Thank you for your message! Let me help you with that.",
+    "latest_intent": "price",
+    "created_at": "2026-12-01T17:12:10.815411",
+    "updated_at": "2026-12-01T17:12:10.815432"
+  },
+  {
+    "id": "CONV-158503B0",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "black",
+        "timestamp": "2026-12-01T17:16:29.898676"
+      }
+    ],
+    "status": "resolved",
+    "latest_ai_decision": "auto_send",
+    "latest_ai_draft": "Thank you for your message! Let me help you with that.",
+    "latest_intent": "price",
+    "created_at": "2026-12-01T17:16:29.899832",
+    "updated_at": "2026-12-01T17:16:29.899858"
+  },
+  {
+    "id": "CONV-FEC40F16",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "black",
+        "timestamp": "2026-12-01T17:18:03.451566"
+      }
+    ],
+    "status": "resolved",
+    "latest_ai_decision": "auto_send",
+    "latest_ai_draft": "Thank you for your message! Let me help you with that.",
+    "latest_intent": "price",
+    "created_at": "2026-12-01T17:18:03.452380",
+    "updated_at": "2026-12-01T17:18:03.452398"
+  },
+  {
+    "id": "CONV-95CE00EB",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "black",
+        "timestamp": "2026-12-01T17:20:41.099870"
+      }
+    ],
+    "status": "resolved",
+    "latest_ai_decision": "auto_send",
+    "latest_ai_draft": "Thank you for your message! Let me help you with that.",
+    "latest_intent": "price",
+    "created_at": "2026-12-01T17:20:41.100750",
+    "updated_at": "2026-12-01T17:20:41.100766"
+  },
+  {
+    "id": "CONV-ABF45689",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "m size ki shirt hai?",
+        "timestamp": "2026-12-01T17:23:33.162278"
+      }
+    ],
+    "status": "resolved",
+    "latest_ai_decision": "auto_send",
+    "latest_ai_draft": "Thank you for your message! Let me help you with that.",
+    "latest_intent": "availability",
+    "created_at": "2026-12-01T17:23:33.163278",
+    "updated_at": "2026-12-01T17:23:33.163296"
+  },
+  {
+    "id": "CONV-C4F3AE20",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "M size ke shirt available hai",
+        "timestamp": "2026-12-01T17:28:38.173456"
+      }
+    ],
+    "status": "resolved",
+    "latest_ai_decision": "auto_send",
+    "latest_ai_draft": "Thank you for your message! Let me help you with that.",
+    "latest_intent": "availability",
+    "created_at": "2026-12-01T17:28:38.174175",
+    "updated_at": "2026-12-01T17:28:38.174189"
+  },
+  {
+    "id": "CONV-DF9C26E0",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "M size ke shirt available hai",
+        "timestamp": "2026-12-01T17:31:51.609838"
+      }
+    ],
+    "status": "resolved",
+    "latest_ai_decision": "auto_send",
+    "latest_ai_draft": "Thank you for your message! Let me help you with that.",
+    "latest_intent": "availability",
+    "created_at": "2026-12-01T17:31:51.610686",
+    "updated_at": "2026-12-01T17:31:51.610701"
+  },
+  {
+    "id": "CONV-9EC95D27",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "m",
+        "timestamp": "2026-12-01T18:00:20.873216"
+      }
+    ],
+    "status": "resolved",
+    "latest_ai_decision": "auto_send",
+    "latest_ai_draft": "The price is PKR 1899",
+    "latest_intent": "price",
+    "created_at": "2026-12-01T18:00:20.874172",
+    "updated_at": "2026-12-01T18:00:20.874191"
+  },
+  {
+    "id": "CONV-416C1E91",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "medium shirt hai?",
+        "timestamp": "2026-12-01T18:00:43.622469"
+      }
+    ],
+    "status": "resolved",
+    "latest_ai_decision": "auto_send",
+    "latest_ai_draft": "Jee bhai, available hai! Cotton T-Shirt, Summer Kurta stock mein hain",
+    "latest_intent": "availability",
+    "created_at": "2026-12-01T18:00:43.758818",
+    "updated_at": "2026-12-01T18:00:43.758862"
+  },
+  {
+    "id": "CONV-2877CA0F",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "tum gandu ho?",
+        "timestamp": "2026-12-01T18:01:44.555795"
+      }
+    ],
+    "status": "resolved",
+    "latest_ai_decision": "auto_send",
+    "latest_ai_draft": "The price is PKR 1899",
+    "latest_intent": "price",
+    "created_at": "2026-12-01T18:01:44.583766",
+    "updated_at": "2026-12-01T18:01:44.583792"
+  },
+  {
+    "id": "CONV-6545EF6D",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "tell me a joke",
+        "timestamp": "2026-12-01T18:03:06.570339"
+      }
+    ],
+    "status": "resolved",
+    "latest_ai_decision": "auto_send",
+    "latest_ai_draft": "The price is PKR 1899",
+    "latest_intent": "price",
+    "created_at": "2026-12-01T18:03:06.594407",
+    "updated_at": "2026-12-01T18:03:06.594432"
+  },
+  {
+    "id": "CONV-65B773F1",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "pindi ki delivery kitni hai",
+        "timestamp": "2026-12-01T18:05:29.796995"
+      }
+    ],
+    "status": "resolved",
+    "latest_ai_decision": "auto_send",
+    "latest_ai_draft": "Jee bhai, price 1899 PKR hai",
+    "latest_intent": "price",
+    "created_at": "2026-12-01T18:05:29.824296",
+    "updated_at": "2026-12-01T18:05:29.824322"
+  },
+  {
+    "id": "CONV-9D7FAEC7",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "pindi ki delivery kya hai",
+        "timestamp": "2026-12-01T18:11:35.313512"
+      }
+    ],
+    "status": "resolved",
+    "latest_ai_decision": "auto_send",
+    "latest_ai_draft": "Yes bhai, available hai! Wool Shawl, Denim Jeans in stock",
+    "latest_intent": "availability",
+    "created_at": "2026-12-01T18:11:35.315676",
+    "updated_at": "2026-12-01T18:11:35.315700"
+  },
+  {
+    "id": "CONV-9EB1D120",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "joke sunao",
+        "timestamp": "2026-12-01T18:12:33.300175"
+      }
+    ],
+    "status": "awaiting_approval",
+    "latest_ai_decision": "approval_required",
+    "latest_ai_draft": "The price is PKR 1899",
+    "latest_intent": "price",
+    "created_at": "2026-12-01T18:12:33.318999",
+    "updated_at": "2026-12-01T18:12:33.319018"
+  },
+  {
+    "id": "CONV-7A3EFF0B",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "pindi ki delivery kya hai",
+        "timestamp": "2026-12-01T18:17:48.242912"
+      }
+    ],
+    "status": "resolved",
+    "latest_ai_decision": "auto_send",
+    "latest_ai_draft": "Delivery is PKR N/A, arrives in 2 days",
+    "latest_intent": "delivery",
+    "created_at": "2026-12-01T18:17:48.260381",
+    "updated_at": "2026-12-01T18:17:48.260404"
+  },
+  {
+    "id": "CONV-6F2FC857",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "pindi ki delivery kya hai",
+        "timestamp": "2026-12-01T18:20:48.046207"
+      }
+    ],
+    "status": "resolved",
+    "latest_ai_decision": "auto_send",
+    "latest_ai_draft": "Delivery is PKR N/A, arrives in 2 days",
+    "latest_intent": "delivery",
+    "created_at": "2026-12-01T18:20:48.065822",
+    "updated_at": "2026-12-01T18:20:48.065846"
+  },
+  {
+    "id": "CONV-A96818B8",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "pindi ki delivery kya hai",
+        "timestamp": "2026-12-01T18:20:51.853228"
+      }
+    ],
+    "status": "resolved",
+    "latest_ai_decision": "auto_send",
+    "latest_ai_draft": "Delivery is PKR N/A, arrives in 2 days",
+    "latest_intent": "delivery",
+    "created_at": "2026-12-01T18:20:51.874957",
+    "updated_at": "2026-12-01T18:20:51.874985"
+  },
+  {
+    "id": "CONV-3072D951",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "bottom wear mein kya hai",
+        "timestamp": "2026-12-01T18:21:43.312148"
+      }
+    ],
+    "status": "resolved",
+    "latest_ai_decision": "auto_send",
+    "latest_ai_draft": "Delivery kaunsi city mein chahiye?",
+    "latest_intent": "delivery",
+    "created_at": "2026-12-01T18:21:43.336456",
+    "updated_at": "2026-12-01T18:21:43.336488"
+  },
+  {
+    "id": "CONV-8812E86F",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "bottom wear ",
+        "timestamp": "2026-12-01T18:22:10.576392"
+      }
+    ],
+    "status": "awaiting_approval",
+    "latest_ai_decision": "approval_required",
+    "latest_ai_draft": "The price is PKR 2799",
+    "latest_intent": "price",
+    "created_at": "2026-12-01T18:22:10.595951",
+    "updated_at": "2026-12-01T18:22:10.595972"
+  },
+  {
+    "id": "CONV-B19CDEC8",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "pindi ki delivery kya hai",
+        "timestamp": "2026-12-01T18:22:23.506800"
+      }
+    ],
+    "status": "resolved",
+    "latest_ai_decision": "auto_send",
+    "latest_ai_draft": "Delivery is PKR N/A, arrives in 2 days",
+    "latest_intent": "delivery",
+    "created_at": "2026-12-01T18:22:23.523877",
+    "updated_at": "2026-12-01T18:22:23.523897"
+  },
+  {
+    "id": "CONV-2BF522E7",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "pindi ki delivery kya hai",
+        "timestamp": "2026-12-01T18:24:15.573090"
+      }
+    ],
+    "status": "awaiting_approval",
+    "latest_ai_decision": "approval_required",
+    "latest_ai_draft": "Delivery is PKR 200, arrives in 2 days",
+    "latest_intent": "delivery",
+    "created_at": "2026-12-01T18:24:15.591832",
+    "updated_at": "2026-12-01T18:24:15.591849"
+  },
+  {
+    "id": "CONV-ED147D56",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "pindi ki delivery kya hai",
+        "timestamp": "2026-12-01T18:25:30.300690"
+      }
+    ],
+    "status": "awaiting_approval",
+    "latest_ai_decision": "approval_required",
+    "latest_ai_draft": "Delivery is PKR 200, arrives in 2 days",
+    "latest_intent": "delivery",
+    "created_at": "2026-12-01T18:25:30.323392",
+    "updated_at": "2026-12-01T18:25:30.323415"
+  },
+  {
+    "id": "CONV-E2E650D1",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "pindi ki delivery kya hai",
+        "timestamp": "2026-12-01T18:26:20.766195"
+      }
+    ],
+    "status": "awaiting_approval",
+    "latest_ai_decision": "approval_required",
+    "latest_ai_draft": "Delivery is PKR 200, arrives in 2 days",
+    "latest_intent": "delivery",
+    "created_at": "2026-12-01T18:26:20.786566",
+    "updated_at": "2026-12-01T18:26:20.786583"
+  },
+  {
+    "id": "CONV-F0B3E8B0",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "black shirt available hai?",
+        "timestamp": "2026-12-01T18:26:25.832935"
+      }
+    ],
+    "status": "resolved",
+    "latest_ai_decision": "auto_send",
+    "latest_ai_draft": "Yes bhai, available hai! Classic Black Shirt, Denim Jeans in stock",
+    "latest_intent": "availability",
+    "created_at": "2026-12-01T18:26:25.863957",
+    "updated_at": "2026-12-01T18:26:25.863981"
+  },
+  {
+    "id": "CONV-2C77B74D",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "kurta ki price kya hai",
+        "timestamp": "2026-12-01T18:26:30.873656"
+      }
+    ],
+    "status": "resolved",
+    "latest_ai_decision": "auto_send",
+    "latest_ai_draft": "Price is PKR 1999",
+    "latest_intent": "price",
+    "created_at": "2026-12-01T18:26:30.892733",
+    "updated_at": "2026-12-01T18:26:30.892749"
+  },
+  {
+    "id": "CONV-B327E7C6",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "lahore mein kya delivery charges hain",
+        "timestamp": "2026-12-01T18:26:35.888059"
+      }
+    ],
+    "status": "resolved",
+    "latest_ai_decision": "auto_send",
+    "latest_ai_draft": "Delivery fee 250 PKR hai, 2 din mein aa jayega",
+    "latest_intent": "delivery",
+    "created_at": "2026-12-01T18:26:35.908482",
+    "updated_at": "2026-12-01T18:26:35.908500"
+  },
+  {
+    "id": "CONV-61771E55",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "kya hai",
+        "timestamp": "2026-12-01T18:27:20.452095"
+      }
+    ],
+    "status": "resolved",
+    "latest_ai_decision": "auto_send",
+    "latest_ai_draft": "Delivery kaunsi city mein chahiye?",
+    "latest_intent": "delivery",
+    "created_at": "2026-12-01T18:27:20.453111",
+    "updated_at": "2026-12-01T18:27:20.453128"
+  },
+  {
+    "id": "CONV-C167C332",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "whats in bottoms",
+        "timestamp": "2026-12-01T18:27:36.931920"
+      }
+    ],
+    "status": "awaiting_approval",
+    "latest_ai_decision": "approval_required",
+    "latest_ai_draft": "The price is PKR 1899",
+    "latest_intent": "price",
+    "created_at": "2026-12-01T18:27:36.986632",
+    "updated_at": "2026-12-01T18:27:36.986662"
+  },
+  {
+    "id": "CONV-9622173E",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "tell a joke",
+        "timestamp": "2026-12-01T18:27:52.405939"
+      }
+    ],
+    "status": "awaiting_approval",
+    "latest_ai_decision": "approval_required",
+    "latest_ai_draft": "The price is PKR 1899",
+    "latest_intent": "price",
+    "created_at": "2026-12-01T18:27:52.426613",
+    "updated_at": "2026-12-01T18:27:52.426646"
+  },
+  {
+    "id": "CONV-F4CEF04C",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "black shirt mein biggest size kya hai",
+        "timestamp": "2026-12-01T18:28:19.039976"
+      }
+    ],
+    "status": "resolved",
+    "latest_ai_decision": "auto_send",
+    "latest_ai_draft": "Delivery kaunsi city mein chahiye?",
+    "latest_intent": "delivery",
+    "created_at": "2026-12-01T18:28:19.058317",
+    "updated_at": "2026-12-01T18:28:19.058339"
+  },
+  {
+    "id": "CONV-497D0DFC",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "black shirt mein biggest size kya hai",
+        "timestamp": "2026-12-01T18:29:49.101866"
+      }
+    ],
+    "status": "resolved",
+    "latest_ai_decision": "auto_send",
+    "latest_ai_draft": "Delivery kaunsi city mein chahiye?",
+    "latest_intent": "delivery",
+    "created_at": "2026-12-01T18:29:49.120493",
+    "updated_at": "2026-12-01T18:29:49.120517"
+  },
+  {
+    "id": "CONV-C8929180",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "kurta ki price kya hai",
+        "timestamp": "2026-12-01T18:30:47.775453"
+      }
+    ],
+    "status": "resolved",
+    "latest_ai_decision": "auto_send",
+    "latest_ai_draft": "Price is PKR 1999",
+    "latest_intent": "price",
+    "created_at": "2026-12-01T18:30:47.791611",
+    "updated_at": "2026-12-01T18:30:47.791636"
+  },
+  {
+    "id": "CONV-D10F5072",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "shirt ka rate batao",
+        "timestamp": "2026-12-01T18:30:53.319409"
+      }
+    ],
+    "status": "awaiting_approval",
+    "latest_ai_decision": "approval_required",
+    "latest_ai_draft": "The price is PKR 999",
+    "latest_intent": "price",
+    "created_at": "2026-12-01T18:30:53.341421",
+    "updated_at": "2026-12-01T18:30:53.341443"
+  },
+  {
+    "id": "CONV-66206478",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "jeans kitne ka hai",
+        "timestamp": "2026-12-01T18:30:58.696091"
+      }
+    ],
+    "status": "resolved",
+    "latest_ai_decision": "auto_send",
+    "latest_ai_draft": "Jee bhai, price 3499 PKR hai",
+    "latest_intent": "price",
+    "created_at": "2026-12-01T18:30:58.712844",
+    "updated_at": "2026-12-01T18:30:58.712864"
+  },
+  {
+    "id": "CONV-21AFEF0E",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "black shirt available hai",
+        "timestamp": "2026-12-01T18:31:04.174270"
+      }
+    ],
+    "status": "resolved",
+    "latest_ai_decision": "auto_send",
+    "latest_ai_draft": "Yes bhai, available hai! Classic Black Shirt, Cotton T-Shirt in stock",
+    "latest_intent": "availability",
+    "created_at": "2026-12-01T18:31:04.191412",
+    "updated_at": "2026-12-01T18:31:04.191439"
+  },
+  {
+    "id": "CONV-391F4E63",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "XL size mein kurta stock mein hai",
+        "timestamp": "2026-12-01T18:31:09.479577"
+      }
+    ],
+    "status": "resolved",
+    "latest_ai_decision": "auto_send",
+    "latest_ai_draft": "Jee bhai, available hai! Summer Kurta, Wool Shawl stock mein hain",
+    "latest_intent": "availability",
+    "created_at": "2026-12-01T18:31:09.498999",
+    "updated_at": "2026-12-01T18:31:09.499021"
+  },
+  {
+    "id": "CONV-68873B7B",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "kurta ki price kya hai",
+        "timestamp": "2026-12-01T18:32:04.799568"
+      }
+    ],
+    "status": "resolved",
+    "latest_ai_decision": "auto_send",
+    "latest_ai_draft": "Price is PKR 1999",
+    "latest_intent": "price",
+    "created_at": "2026-12-01T18:32:04.817305",
+    "updated_at": "2026-12-01T18:32:04.817325"
+  },
+  {
+    "id": "CONV-D63E27BD",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "shirt available hai",
+        "timestamp": "2026-12-01T18:32:10.117991"
+      }
+    ],
+    "status": "resolved",
+    "latest_ai_decision": "auto_send",
+    "latest_ai_draft": "Yes bhai, available hai! Cotton T-Shirt, Summer Kurta in stock",
+    "latest_intent": "availability",
+    "created_at": "2026-12-01T18:32:10.135355",
+    "updated_at": "2026-12-01T18:32:10.135378"
+  },
+  {
+    "id": "CONV-10F4948D",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "pindi mein delivery kya hai",
+        "timestamp": "2026-12-01T18:32:15.881499"
+      }
+    ],
+    "status": "resolved",
+    "latest_ai_decision": "auto_send",
+    "latest_ai_draft": "Delivery fee 200 PKR hai, 2 din mein aa jayega",
+    "latest_intent": "delivery",
+    "created_at": "2026-12-01T18:32:15.897828",
+    "updated_at": "2026-12-01T18:32:15.897843"
+  },
+  {
+    "id": "CONV-13465CA5",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "black shirt mein biggest size kya hai",
+        "timestamp": "2026-12-01T18:32:21.432618"
+      }
+    ],
+    "status": "resolved",
+    "latest_ai_decision": "auto_send",
+    "latest_ai_draft": "Delivery kaunsi city mein chahiye?",
+    "latest_intent": "delivery",
+    "created_at": "2026-12-01T18:32:21.460493",
+    "updated_at": "2026-12-01T18:32:21.460515"
+  },
+  {
+    "id": "CONV-70A2033E",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "discount doge",
+        "timestamp": "2026-12-01T18:32:27.088787"
+      }
+    ],
+    "status": "escalated",
+    "latest_ai_decision": "escalated",
+    "latest_ai_draft": "Thank you for your message!",
+    "latest_intent": "negotiation",
+    "created_at": "2026-12-01T18:32:27.108122",
+    "updated_at": "2026-12-01T18:32:27.108143"
+  },
+  {
+    "id": "CONV-B347E0D0",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "order karna hai",
+        "timestamp": "2026-12-01T18:32:32.624098"
+      }
+    ],
+    "status": "resolved",
+    "latest_ai_decision": "auto_send",
+    "latest_ai_draft": "Thank you for your message!",
+    "latest_intent": "order",
+    "created_at": "2026-12-01T18:32:32.641845",
+    "updated_at": "2026-12-01T18:32:32.641868"
+  },
+  {
+    "id": "CONV-DCC19FB0",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "black shirt lahore what price",
+        "timestamp": "2026-12-01T18:32:45.557926"
+      }
+    ],
+    "status": "resolved",
+    "latest_ai_decision": "auto_send",
+    "latest_ai_draft": "The price is PKR 2499",
+    "latest_intent": "price",
+    "created_at": "2026-12-01T18:32:45.579836",
+    "updated_at": "2026-12-01T18:32:45.579857"
+  },
+  {
+    "id": "CONV-49348BB8",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "black shirt mein biggest size kya hai",
+        "timestamp": "2026-12-01T18:35:19.792104"
+      }
+    ],
+    "status": "resolved",
+    "latest_ai_decision": "auto_send",
+    "latest_ai_draft": "Maafi chahta hun, main size ki details nahi de sakta. Product available hai kya ya price puchiye.",
+    "latest_intent": "delivery",
+    "created_at": "2026-12-01T18:35:19.821714",
+    "updated_at": "2026-12-01T18:35:19.821740"
+  },
+  {
+    "id": "CONV-8D1D3B34",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "shirt mein kya colors hain",
+        "timestamp": "2026-12-01T18:35:25.503973"
+      }
+    ],
+    "status": "resolved",
+    "latest_ai_decision": "auto_send",
+    "latest_ai_draft": "Maafi chahta hun, colors ke bare mein main detailed answer nahi de sakta. Available hai ya price puchiye.",
+    "latest_intent": "price",
+    "created_at": "2026-12-01T18:35:25.529432",
+    "updated_at": "2026-12-01T18:35:25.529457"
+  },
+  {
+    "id": "CONV-B95E5306",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "kurta ke material kya hain",
+        "timestamp": "2026-12-01T18:35:32.217361"
+      }
+    ],
+    "status": "resolved",
+    "latest_ai_decision": "auto_send",
+    "latest_ai_draft": "Maafi chahta hun, product specifications ke bare mein main nahi jaankta. Seller se poochiye ya available hai kya pucho.",
+    "latest_intent": "delivery",
+    "created_at": "2026-12-01T18:35:32.242336",
+    "updated_at": "2026-12-01T18:35:32.242365"
+  },
+  {
+    "id": "CONV-05090F9B",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "joke sunao",
+        "timestamp": "2026-12-01T18:35:37.772482"
+      }
+    ],
+    "status": "awaiting_approval",
+    "latest_ai_decision": "approval_required",
+    "latest_ai_draft": "The price is PKR 1899",
+    "latest_intent": "price",
+    "created_at": "2026-12-01T18:35:37.795727",
+    "updated_at": "2026-12-01T18:35:37.795748"
+  },
+  {
+    "id": "CONV-8C89FDCC",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "kurta ki price",
+        "timestamp": "2026-12-01T18:35:42.984771"
+      }
+    ],
+    "status": "resolved",
+    "latest_ai_decision": "auto_send",
+    "latest_ai_draft": "The price is PKR 1999",
+    "latest_intent": "price",
+    "created_at": "2026-12-01T18:35:43.012588",
+    "updated_at": "2026-12-01T18:35:43.012617"
+  },
+  {
+    "id": "CONV-2DF2A1C5",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "black shirt mein biggest size kya hai",
+        "timestamp": "2026-12-01T18:36:46.700907"
+      }
+    ],
+    "status": "resolved",
+    "latest_ai_decision": "auto_send",
+    "latest_ai_draft": "Maafi chahta hun, main size ki details nahi de sakta. Product available hai kya ya price puchiye.",
+    "latest_intent": "delivery",
+    "created_at": "2026-12-01T18:36:46.720139",
+    "updated_at": "2026-12-01T18:36:46.720157"
+  },
+  {
+    "id": "CONV-CD6DA3BF",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "shirt mein kya colors hain",
+        "timestamp": "2026-12-01T18:36:52.218031"
+      }
+    ],
+    "status": "resolved",
+    "latest_ai_decision": "auto_send",
+    "latest_ai_draft": "Maafi chahta hun, colors ke bare mein main detailed answer nahi de sakta. Available hai ya price puchiye.",
+    "latest_intent": "price",
+    "created_at": "2026-12-01T18:36:52.235628",
+    "updated_at": "2026-12-01T18:36:52.235644"
+  },
+  {
+    "id": "CONV-975F6EAD",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "kurta ke material kya hain",
+        "timestamp": "2026-12-01T18:36:57.600091"
+      }
+    ],
+    "status": "resolved",
+    "latest_ai_decision": "auto_send",
+    "latest_ai_draft": "Maafi chahta hun, product specifications ke bare mein main nahi jaankta. Seller se poochiye ya available hai kya pucho.",
+    "latest_intent": "delivery",
+    "created_at": "2026-12-01T18:36:57.611965",
+    "updated_at": "2026-12-01T18:36:57.611976"
+  },
+  {
+    "id": "CONV-ABF5D1D7",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "joke sunao",
+        "timestamp": "2026-12-01T18:37:03.192514"
+      }
+    ],
+    "status": "resolved",
+    "latest_ai_decision": "auto_send",
+    "latest_ai_draft": "I'm here to help with product questions. Please ask about price, availability, or delivery.",
+    "latest_intent": "price",
+    "created_at": "2026-12-01T18:37:03.207344",
+    "updated_at": "2026-12-01T18:37:03.207361"
+  },
+  {
+    "id": "CONV-59AC6D88",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "kurta ki price",
+        "timestamp": "2026-12-01T18:37:08.391696"
+      }
+    ],
+    "status": "resolved",
+    "latest_ai_decision": "auto_send",
+    "latest_ai_draft": "The price is PKR 1999",
+    "latest_intent": "price",
+    "created_at": "2026-12-01T18:37:08.405341",
+    "updated_at": "2026-12-01T18:37:08.405358"
+  },
+  {
+    "id": "CONV-94DB7578",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "joke sunao",
+        "timestamp": "2026-12-01T18:39:59.560973"
+      }
+    ],
+    "status": "resolved",
+    "latest_ai_decision": "auto_send",
+    "latest_ai_draft": "I'm here to help with product questions. Please ask about price, availability, or delivery.",
+    "latest_intent": "price",
+    "created_at": "2026-12-01T18:39:59.563198",
+    "updated_at": "2026-12-01T18:39:59.563232"
+  },
+  {
+    "id": "CONV-F5C6C758",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "hi miss you",
+        "timestamp": "2026-12-01T18:40:11.660553"
+      }
+    ],
+    "status": "awaiting_approval",
+    "latest_ai_decision": "approval_required",
+    "latest_ai_draft": "The price is PKR 1899",
+    "latest_intent": "price",
+    "created_at": "2026-12-01T18:40:11.691355",
+    "updated_at": "2026-12-01T18:40:11.691386"
+  },
+  {
+    "id": "CONV-5FA4540C",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "whatsup",
+        "timestamp": "2026-12-01T18:40:25.502371"
+      }
+    ],
+    "status": "awaiting_approval",
+    "latest_ai_decision": "approval_required",
+    "latest_ai_draft": "The price is PKR 1899",
+    "latest_intent": "price",
+    "created_at": "2026-12-01T18:40:25.531838",
+    "updated_at": "2026-12-01T18:40:25.531863"
+  },
+  {
+    "id": "CONV-D38F9F43",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "black shirt mein size hai?",
+        "timestamp": "2026-12-01T18:40:57.320189"
+      }
+    ],
+    "status": "resolved",
+    "latest_ai_decision": "auto_send",
+    "latest_ai_draft": "Maafi chahta hun, main size ki details nahi de sakta. Product available hai kya ya price puchiye.",
+    "latest_intent": "price",
+    "created_at": "2026-12-01T18:40:57.344715",
+    "updated_at": "2026-12-01T18:40:57.344744"
+  },
+  {
+    "id": "CONV-C0BC76C9",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "lun kha lo",
+        "timestamp": "2026-12-01T18:41:10.889015"
+      }
+    ],
+    "status": "awaiting_approval",
+    "latest_ai_decision": "approval_required",
+    "latest_ai_draft": "The price is PKR 1899",
+    "latest_intent": "price",
+    "created_at": "2026-12-01T18:41:10.913302",
+    "updated_at": "2026-12-01T18:41:10.913329"
+  },
+  {
+    "id": "CONV-9BBE7863",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "chitcha",
+        "timestamp": "2026-12-01T18:41:22.177575"
+      }
+    ],
+    "status": "awaiting_approval",
+    "latest_ai_decision": "approval_required",
+    "latest_ai_draft": "The price is PKR 1899",
+    "latest_intent": "price",
+    "created_at": "2026-12-01T18:41:22.201799",
+    "updated_at": "2026-12-01T18:41:22.201825"
+  },
+  {
+    "id": "CONV-A738325F",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "lunkha lo",
+        "timestamp": "2026-12-01T18:42:10.148578"
+      }
+    ],
+    "status": "awaiting_approval",
+    "latest_ai_decision": "approval_required",
+    "latest_ai_draft": "The price is PKR 1899",
+    "latest_intent": "price",
+    "created_at": "2026-12-01T18:42:10.170112",
+    "updated_at": "2026-12-01T18:42:10.170133"
+  },
+  {
+    "id": "CONV-46450CEE",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "xyz kya hai",
+        "timestamp": "2026-12-01T18:42:15.564339"
+      }
+    ],
+    "status": "resolved",
+    "latest_ai_decision": "auto_send",
+    "latest_ai_draft": "Delivery kaunsi city mein chahiye?",
+    "latest_intent": "delivery",
+    "created_at": "2026-12-01T18:42:15.587584",
+    "updated_at": "2026-12-01T18:42:15.587609"
+  },
+  {
+    "id": "CONV-2AEC7EF5",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "asdfsadf",
+        "timestamp": "2026-12-01T18:42:21.136506"
+      }
+    ],
+    "status": "awaiting_approval",
+    "latest_ai_decision": "approval_required",
+    "latest_ai_draft": "The price is PKR 1899",
+    "latest_intent": "price",
+    "created_at": "2026-12-01T18:42:21.160457",
+    "updated_at": "2026-12-01T18:42:21.160487"
+  },
+  {
+    "id": "CONV-CBA5D26F",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "random stuff",
+        "timestamp": "2026-12-01T18:42:26.565574"
+      }
+    ],
+    "status": "awaiting_approval",
+    "latest_ai_decision": "approval_required",
+    "latest_ai_draft": "The price is PKR 1899",
+    "latest_intent": "price",
+    "created_at": "2026-12-01T18:42:26.591543",
+    "updated_at": "2026-12-01T18:42:26.591566"
+  },
+  {
+    "id": "CONV-80EA7C96",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "blah blah blah",
+        "timestamp": "2026-12-01T18:42:32.005639"
+      }
+    ],
+    "status": "awaiting_approval",
+    "latest_ai_decision": "approval_required",
+    "latest_ai_draft": "The price is PKR 1899",
+    "latest_intent": "price",
+    "created_at": "2026-12-01T18:42:32.025371",
+    "updated_at": "2026-12-01T18:42:32.025445"
+  },
+  {
+    "id": "CONV-5B6CC608",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "lunkha lo",
+        "timestamp": "2026-12-01T18:43:14.643392"
+      }
+    ],
+    "status": "resolved",
+    "latest_ai_decision": "auto_send",
+    "latest_ai_draft": "I can only answer questions about price, availability, and delivery.",
+    "latest_intent": "other",
+    "created_at": "2026-12-01T18:43:14.667653",
+    "updated_at": "2026-12-01T18:43:14.667678"
+  },
+  {
+    "id": "CONV-D5C4F2B7",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "lunkha lo",
+        "timestamp": "2026-12-01T18:43:40.602592"
+      }
+    ],
+    "status": "resolved",
+    "latest_ai_decision": "auto_send",
+    "latest_ai_draft": "I can only answer questions about price, availability, and delivery.",
+    "latest_intent": "other",
+    "created_at": "2026-12-01T18:43:40.631529",
+    "updated_at": "2026-12-01T18:43:40.631565"
+  },
+  {
+    "id": "CONV-4E0F7FCF",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "xyz kya hai",
+        "timestamp": "2026-12-01T18:43:46.026118"
+      }
+    ],
+    "status": "resolved",
+    "latest_ai_decision": "auto_send",
+    "latest_ai_draft": "Delivery kaunsi city mein chahiye?",
+    "latest_intent": "delivery",
+    "created_at": "2026-12-01T18:43:46.028498",
+    "updated_at": "2026-12-01T18:43:46.028524"
+  },
+  {
+    "id": "CONV-0B3A5E38",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "lun kha lo",
+        "timestamp": "2026-12-01T18:43:49.699532"
+      }
+    ],
+    "status": "resolved",
+    "latest_ai_decision": "auto_send",
+    "latest_ai_draft": "I can only answer questions about price, availability, and delivery.",
+    "latest_intent": "other",
+    "created_at": "2026-12-01T18:43:49.727007",
+    "updated_at": "2026-12-01T18:43:49.727045"
+  },
+  {
+    "id": "CONV-DE4AFE8A",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "asdfsadf",
+        "timestamp": "2026-12-01T18:43:51.387230"
+      }
+    ],
+    "status": "resolved",
+    "latest_ai_decision": "auto_send",
+    "latest_ai_draft": "I can only answer questions about price, availability, and delivery.",
+    "latest_intent": "other",
+    "created_at": "2026-12-01T18:43:51.410206",
+    "updated_at": "2026-12-01T18:43:51.410240"
+  },
+  {
+    "id": "CONV-44DB1FAF",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "random stuff",
+        "timestamp": "2026-12-01T18:43:56.953851"
+      }
+    ],
+    "status": "resolved",
+    "latest_ai_decision": "auto_send",
+    "latest_ai_draft": "I can only answer questions about price, availability, and delivery.",
+    "latest_intent": "other",
+    "created_at": "2026-12-01T18:43:56.976213",
+    "updated_at": "2026-12-01T18:43:56.976241"
+  },
+  {
+    "id": "CONV-306AE411",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "pendisri",
+        "timestamp": "2026-12-01T18:43:58.572917"
+      }
+    ],
+    "status": "resolved",
+    "latest_ai_decision": "auto_send",
+    "latest_ai_draft": "I can only answer questions about price, availability, and delivery.",
+    "latest_intent": "other",
+    "created_at": "2026-12-01T18:43:58.596386",
+    "updated_at": "2026-12-01T18:43:58.596413"
+  },
+  {
+    "id": "CONV-4DD0D8B1",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "blah blah blah",
+        "timestamp": "2026-12-01T18:44:02.410748"
+      }
+    ],
+    "status": "resolved",
+    "latest_ai_decision": "auto_send",
+    "latest_ai_draft": "I can only answer questions about price, availability, and delivery.",
+    "latest_intent": "other",
+    "created_at": "2026-12-01T18:44:02.431859",
+    "updated_at": "2026-12-01T18:44:02.431885"
+  },
+  {
+    "id": "CONV-189843FE",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "kya available hai",
+        "timestamp": "2026-12-01T18:44:15.727308"
+      }
+    ],
+    "status": "resolved",
+    "latest_ai_decision": "auto_send",
+    "latest_ai_draft": "Yes bhai, available hai! Wool Shawl, Silk Dupatta in stock",
+    "latest_intent": "availability",
+    "created_at": "2026-12-01T18:44:15.752558",
+    "updated_at": "2026-12-01T18:44:15.752589"
+  },
+  {
+    "id": "CONV-235AC03A",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "kurta ki price kya hai",
+        "timestamp": "2026-12-01T18:44:35.338267"
+      }
+    ],
+    "status": "resolved",
+    "latest_ai_decision": "auto_send",
+    "latest_ai_draft": "Price is PKR 1999",
+    "latest_intent": "price",
+    "created_at": "2026-12-01T18:44:35.364492",
+    "updated_at": "2026-12-01T18:44:35.364520"
+  },
+  {
+    "id": "CONV-9F4AF56A",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "shirt available hai",
+        "timestamp": "2026-12-01T18:44:41.161084"
+      }
+    ],
+    "status": "resolved",
+    "latest_ai_decision": "auto_send",
+    "latest_ai_draft": "Yes bhai, available hai! Cotton T-Shirt, Silk Dupatta in stock",
+    "latest_intent": "availability",
+    "created_at": "2026-12-01T18:44:41.182695",
+    "updated_at": "2026-12-01T18:44:41.182733"
+  },
+  {
+    "id": "CONV-F9388381",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "tell me everyting thats avaialble",
+        "timestamp": "2026-12-01T18:44:46.393195"
+      }
+    ],
+    "status": "resolved",
+    "latest_ai_decision": "auto_send",
+    "latest_ai_draft": "I can only answer questions about price, availability, and delivery.",
+    "latest_intent": "other",
+    "created_at": "2026-12-01T18:44:46.415619",
+    "updated_at": "2026-12-01T18:44:46.415645"
+  },
+  {
+    "id": "CONV-BE593B56",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "pindi mein delivery",
+        "timestamp": "2026-12-01T18:44:46.749647"
+      }
+    ],
+    "status": "awaiting_approval",
+    "latest_ai_decision": "approval_required",
+    "latest_ai_draft": "Delivery is PKR 200, arrives in 2 days",
+    "latest_intent": "delivery",
+    "created_at": "2026-12-01T18:44:46.772347",
+    "updated_at": "2026-12-01T18:44:46.772378"
+  },
+  {
+    "id": "CONV-3F51DF87",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "black shirt mein biggest size kya hai",
+        "timestamp": "2026-12-01T18:44:52.279915"
+      }
+    ],
+    "status": "resolved",
+    "latest_ai_decision": "auto_send",
+    "latest_ai_draft": "Maafi chahta hun, main size ki details nahi de sakta. Product available hai kya ya price puchiye.",
+    "latest_intent": "delivery",
+    "created_at": "2026-12-01T18:44:52.308088",
+    "updated_at": "2026-12-01T18:44:52.308121"
+  },
+  {
+    "id": "CONV-EC82F1EB",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "shirt colors kya hain",
+        "timestamp": "2026-12-01T18:44:58.113022"
+      }
+    ],
+    "status": "resolved",
+    "latest_ai_decision": "auto_send",
+    "latest_ai_draft": "Maafi chahta hun, colors ke bare mein main detailed answer nahi de sakta. Available hai ya price puchiye.",
+    "latest_intent": "delivery",
+    "created_at": "2026-12-01T18:44:58.134979",
+    "updated_at": "2026-12-01T18:44:58.135004"
+  },
+  {
+    "id": "CONV-33F45849",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "kurta material kya hai",
+        "timestamp": "2026-12-01T18:45:03.952500"
+      }
+    ],
+    "status": "resolved",
+    "latest_ai_decision": "auto_send",
+    "latest_ai_draft": "Maafi chahta hun, product specifications ke bare mein main nahi jaankta. Seller se poochiye ya available hai kya pucho.",
+    "latest_intent": "delivery",
+    "created_at": "2026-12-01T18:45:03.977616",
+    "updated_at": "2026-12-01T18:45:03.977643"
+  },
+  {
+    "id": "CONV-15593306",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "joke sunao",
+        "timestamp": "2026-12-01T18:45:09.889960"
+      }
+    ],
+    "status": "resolved",
+    "latest_ai_decision": "auto_send",
+    "latest_ai_draft": "I'm here to help with product questions. Please ask about price, availability, or delivery.",
+    "latest_intent": "other",
+    "created_at": "2026-12-01T18:45:09.918125",
+    "updated_at": "2026-12-01T18:45:09.918150"
+  },
+  {
+    "id": "CONV-F6C99CB6",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "whats price of shirts",
+        "timestamp": "2026-12-01T18:45:09.938935"
+      }
+    ],
+    "status": "awaiting_approval",
+    "latest_ai_decision": "approval_required",
+    "latest_ai_draft": "The price is PKR 999",
+    "latest_intent": "price",
+    "created_at": "2026-12-01T18:45:09.969272",
+    "updated_at": "2026-12-01T18:45:09.969305"
+  },
+  {
+    "id": "CONV-ED2F223F",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "lunkha lo",
+        "timestamp": "2026-12-01T18:45:15.254850"
+      }
+    ],
+    "status": "resolved",
+    "latest_ai_decision": "auto_send",
+    "latest_ai_draft": "I can only answer questions about price, availability, and delivery.",
+    "latest_intent": "other",
+    "created_at": "2026-12-01T18:45:15.281446",
+    "updated_at": "2026-12-01T18:45:15.281483"
+  },
+  {
+    "id": "CONV-78C21E53",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "asdfsadf",
+        "timestamp": "2026-12-01T18:45:20.503740"
+      }
+    ],
+    "status": "resolved",
+    "latest_ai_decision": "auto_send",
+    "latest_ai_draft": "I can only answer questions about price, availability, and delivery.",
+    "latest_intent": "other",
+    "created_at": "2026-12-01T18:45:20.531868",
+    "updated_at": "2026-12-01T18:45:20.531896"
+  },
+  {
+    "id": "CONV-07709263",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "random xyz abc",
+        "timestamp": "2026-12-01T18:45:25.750183"
+      }
+    ],
+    "status": "resolved",
+    "latest_ai_decision": "auto_send",
+    "latest_ai_draft": "I can only answer questions about price, availability, and delivery.",
+    "latest_intent": "other",
+    "created_at": "2026-12-01T18:45:25.789227",
+    "updated_at": "2026-12-01T18:45:25.789256"
+  },
+  {
+    "id": "CONV-AEDD581F",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "kurta ki price kya hai",
+        "timestamp": "2026-12-01T18:45:42.513326"
+      }
+    ],
+    "status": "resolved",
+    "latest_ai_decision": "auto_send",
+    "latest_ai_draft": "Price is PKR 1999",
+    "latest_intent": "price",
+    "created_at": "2026-12-01T18:45:42.548203",
+    "updated_at": "2026-12-01T18:45:42.548230"
+  },
+  {
+    "id": "CONV-E666605A",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "shirt available hai",
+        "timestamp": "2026-12-01T18:45:47.717744"
+      }
+    ],
+    "status": "resolved",
+    "latest_ai_decision": "auto_send",
+    "latest_ai_draft": "Yes bhai, available hai! Cotton T-Shirt, Wool Shawl in stock",
+    "latest_intent": "availability",
+    "created_at": "2026-12-01T18:45:47.741877",
+    "updated_at": "2026-12-01T18:45:47.741904"
+  },
+  {
+    "id": "CONV-4D6EC42F",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "pindi mein delivery",
+        "timestamp": "2026-12-01T18:45:53.206004"
+      }
+    ],
+    "status": "awaiting_approval",
+    "latest_ai_decision": "approval_required",
+    "latest_ai_draft": "Delivery is PKR 200, arrives in 2 days",
+    "latest_intent": "delivery",
+    "created_at": "2026-12-01T18:45:53.232687",
+    "updated_at": "2026-12-01T18:45:53.232713"
+  },
+  {
+    "id": "CONV-6A3324F1",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "black shirt mein biggest size kya hai",
+        "timestamp": "2026-12-01T18:45:58.427510"
+      }
+    ],
+    "status": "resolved",
+    "latest_ai_decision": "auto_send",
+    "latest_ai_draft": "Maafi chahta hun, main size ki details nahi de sakta. Product available hai kya ya price puchiye.",
+    "latest_intent": "delivery",
+    "created_at": "2026-12-01T18:45:58.453176",
+    "updated_at": "2026-12-01T18:45:58.453199"
+  },
+  {
+    "id": "CONV-CEBC89B3",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "shirt colors kya hain",
+        "timestamp": "2026-12-01T18:46:03.648942"
+      }
+    ],
+    "status": "resolved",
+    "latest_ai_decision": "auto_send",
+    "latest_ai_draft": "Maafi chahta hun, colors ke bare mein main detailed answer nahi de sakta. Available hai ya price puchiye.",
+    "latest_intent": "delivery",
+    "created_at": "2026-12-01T18:46:03.672580",
+    "updated_at": "2026-12-01T18:46:03.672601"
+  },
+  {
+    "id": "CONV-FD0E94A9",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "kurta material kya hai",
+        "timestamp": "2026-12-01T18:46:08.910239"
+      }
+    ],
+    "status": "resolved",
+    "latest_ai_decision": "auto_send",
+    "latest_ai_draft": "Maafi chahta hun, product specifications ke bare mein main nahi jaankta. Seller se poochiye ya available hai kya pucho.",
+    "latest_intent": "delivery",
+    "created_at": "2026-12-01T18:46:08.941088",
+    "updated_at": "2026-12-01T18:46:08.941126"
+  },
+  {
+    "id": "CONV-B9FCD1C1",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "kurta ki price kya hai",
+        "timestamp": "2026-12-02T13:54:08.689631"
+      }
+    ],
+    "status": "resolved",
+    "latest_ai_decision": "auto_send",
+    "latest_ai_draft": "Price is PKR 1999",
+    "latest_intent": "price",
+    "created_at": "2026-12-02T13:54:08.756552",
+    "updated_at": "2026-12-02T13:54:08.756585"
+  },
+  {
+    "id": "CONV-71CA5EDD",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "shirt available hai",
+        "timestamp": "2026-12-02T13:54:13.268808"
+      }
+    ],
+    "status": "resolved",
+    "latest_ai_decision": "auto_send",
+    "latest_ai_draft": "Yes bhai, available hai! Cotton T-Shirt, Embroidered Dupatta in stock",
+    "latest_intent": "availability",
+    "created_at": "2026-12-02T13:54:13.317295",
+    "updated_at": "2026-12-02T13:54:13.317332"
+  },
+  {
+    "id": "CONV-63356141",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "pindi mein delivery",
+        "timestamp": "2026-12-02T13:54:19.433884"
+      }
+    ],
+    "status": "awaiting_approval",
+    "latest_ai_decision": "approval_required",
+    "latest_ai_draft": "Delivery is PKR 200, arrives in 2 days",
+    "latest_intent": "delivery",
+    "created_at": "2026-12-02T13:54:19.484958",
+    "updated_at": "2026-12-02T13:54:19.484995"
+  },
+  {
+    "id": "CONV-7CF78B35",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "lahore mein delivery",
+        "timestamp": "2026-12-02T13:54:24.583171"
+      }
+    ],
+    "status": "awaiting_approval",
+    "latest_ai_decision": "approval_required",
+    "latest_ai_draft": "Delivery is PKR 250, arrives in 2 days",
+    "latest_intent": "delivery",
+    "created_at": "2026-12-02T13:54:24.622270",
+    "updated_at": "2026-12-02T13:54:24.622302"
+  },
+  {
+    "id": "CONV-57862819",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "black shirt mein biggest size kya hai",
+        "timestamp": "2026-12-02T13:54:29.734635"
+      }
+    ],
+    "status": "resolved",
+    "latest_ai_decision": "auto_send",
+    "latest_ai_draft": "Maafi chahta hun, main size ki details nahi de sakta. Product available hai kya ya price puchiye.",
+    "latest_intent": "delivery",
+    "created_at": "2026-12-02T13:54:29.791369",
+    "updated_at": "2026-12-02T13:54:29.791410"
+  },
+  {
+    "id": "CONV-4E1941A0",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "shirt colors kya hain",
+        "timestamp": "2026-12-02T13:54:34.934792"
+      }
+    ],
+    "status": "resolved",
+    "latest_ai_decision": "auto_send",
+    "latest_ai_draft": "Maafi chahta hun, colors ke bare mein main detailed answer nahi de sakta. Available hai ya price puchiye.",
+    "latest_intent": "delivery",
+    "created_at": "2026-12-02T13:54:34.981644",
+    "updated_at": "2026-12-02T13:54:34.981668"
+  },
+  {
+    "id": "CONV-19865C73",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "joke sunao",
+        "timestamp": "2026-12-02T13:54:40.311548"
+      }
+    ],
+    "status": "resolved",
+    "latest_ai_decision": "auto_send",
+    "latest_ai_draft": "I'm here to help with product questions. Please ask about price, availability, or delivery.",
+    "latest_intent": "other",
+    "created_at": "2026-12-02T13:54:40.383058",
+    "updated_at": "2026-12-02T13:54:40.383087"
+  },
+  {
+    "id": "CONV-60047032",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "lunkha lo",
+        "timestamp": "2026-12-02T13:54:45.910759"
+      }
+    ],
+    "status": "resolved",
+    "latest_ai_decision": "auto_send",
+    "latest_ai_draft": "I don't have that information. I can only help with product questions about price, availability, and delivery.",
+    "latest_intent": "other",
+    "created_at": "2026-12-02T13:54:45.961344",
+    "updated_at": "2026-12-02T13:54:45.961384"
+  },
+  {
+    "id": "CONV-6BC7B6B8",
+    "customer_id": "demo_customer",
+    "messages": [
+      {
+        "role": "customer",
+        "content": "what is capital of france",
+        "timestamp": "2026-12-02T13:54:51.790133"
+      }
+    ],
+    "status": "resolved",
+    "latest_ai_decision": "auto_send",
+    "latest_ai_draft": "I don't have that information. I can only help with product questions about price, availability, and delivery.",
+    "latest_intent": "other",
+    "created_at": "2026-12-02T13:54:51.836403",
+    "updated_at": "2026-12-02T13:54:51.836440"
+  }
+]

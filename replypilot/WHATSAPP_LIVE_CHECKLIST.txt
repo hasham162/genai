@@ -1,0 +1,305 @@
+================================================================================
+WHATSAPP CHATBOT LIVE - SETUP CHECKLIST
+================================================================================
+
+Use this checklist to ensure everything is set up correctly before going live.
+
+================================================================================
+PART 1: CREDENTIALS & CONFIGURATION
+================================================================================
+
+GATHER CREDENTIALS
+  ☐ Have Meta Business Account access
+  ☐ Have WhatsApp Business Account
+  ☐ Phone Number (customers will text this): ________________
+  ☐ Phone Number ID: ________________
+  ☐ Business Account ID: ________________
+  ☐ API Access Token: ________________
+
+UPDATE .env FILE (backend/.env)
+  ☐ WHATSAPP_API_KEY=copied-correctly
+  ☐ WHATSAPP_PHONE_NUMBER_ID=copied-correctly
+  ☐ WHATSAPP_BUSINESS_ACCOUNT_ID=copied-correctly
+  ☐ WHATSAPP_WEBHOOK_VERIFY_TOKEN=replypilot_webhook_token_2024
+  ☐ File saved (Ctrl+S)
+
+RESTART BACKEND
+  ☐ Stop current backend (Ctrl+C)
+  ☐ Start fresh: python -m uvicorn app.main:app --reload --port 8000
+  ☐ See "Application startup complete"
+
+TEST CREDENTIALS LOADED
+  ☐ Run: curl http://localhost:8000/api/whatsapp/health
+  ☐ Response shows: "api_key_configured": true
+  ☐ Response shows: "phone_number_id_configured": true
+  ☐ Response shows: "status": "healthy"
+
+================================================================================
+PART 2: EXPOSE BACKEND
+================================================================================
+
+CHOOSE METHOD
+  ☐ Using ngrok (temporary testing):
+      ☐ Installed ngrok
+      ☐ Running: ngrok http 8000
+      ☐ See: "Forwarding https://????.ngrok.io -> http://localhost:8000"
+      ☐ Copied URL: https://________________.ngrok.io
+  
+  OR
+  
+  ☐ Using Cloud (permanent):
+      ☐ Chosen platform: (Heroku / AWS / Google Cloud / DigitalOcean)
+      ☐ Deployed backend
+      ☐ Got public URL: https://________________
+
+TEST PUBLIC ACCESS
+  ☐ From different network/computer
+  ☐ Run: curl https://your-url/api/whatsapp/health
+  ☐ Response shows healthy
+
+================================================================================
+PART 3: WEBHOOK CONFIGURATION
+================================================================================
+
+OPEN META BUSINESS MANAGER
+  ☐ Logged into https://business.facebook.com
+  ☐ Navigated to WhatsApp Business Account
+  ☐ In Settings → Configuration section
+
+CONFIGURE WEBHOOK
+  ☐ Found Webhooks section
+  ☐ Clicked Configure/Add Webhook
+  ☐ Callback URL field: https://your-url/api/whatsapp/webhook
+  ☐ Verify Token field: replypilot_webhook_token_2024
+
+VERIFY WEBHOOK
+  ☐ Clicked "Verify and Save" or "Verify Token"
+  ☐ Wait for verification (10-30 seconds)
+  ☐ Saw green checkmark / "Verified" message
+  ☐ If failed: checked URL, token, backend running
+  ☐ If failed: restarted backend and tried again
+
+ENABLE EVENTS
+  ☐ Found "Subscribe to events" or "Event subscriptions"
+  ☐ Checked: ☑ messages (REQUIRED)
+  ☐ Checked: ☑ message_status (optional)
+  ☐ Clicked Save
+
+DOUBLE-CHECK META
+  ☐ Callback URL shows in Meta (copy-pasted correctly)
+  ☐ Webhook shows as "Verified" (green)
+  ☐ Events are enabled (messages checked)
+
+================================================================================
+PART 4: TESTING
+================================================================================
+
+HEALTH CHECK
+  ☐ Command: curl https://your-url/api/whatsapp/health
+  ☐ Response includes "status": "healthy"
+  ☐ Response includes "api_key_configured": true
+
+SEND TEST MESSAGE (Real WhatsApp)
+  ☐ Using personal phone
+  ☐ Opened WhatsApp
+  ☐ Found business number in contacts
+  ☐ Sent test message: "hello" or "bhai shirt available?"
+  ☐ WAITED 2-4 seconds
+
+RECEIVED RESPONSE
+  ☐ Got automated response back (not manual)
+  ☐ Response was relevant to query
+  ☐ Response included product info if applicable
+  ☐ Response was in appropriate language (Urdu/English mix)
+
+TEST AUTO-RESPONSE
+  ☐ Sent: "black shirt M available hai?"
+  ☐ Expected auto-response: Yes (high confidence, low risk)
+  ☐ Received auto-response: ☐ Yes ☐ No
+  ☐ Response mentioned: availability, size, price, delivery
+
+TEST ESCALATION
+  ☐ Sent: "product damaged hai, refund chahiye"
+  ☐ Expected escalation: Yes (high risk)
+  ☐ Got escalation message: ☐ Yes ☐ No
+  ☐ Message noted it's being reviewed by seller
+
+MONITOR BACKEND LOGS
+  ☐ Saw incoming message logged
+  ☐ Saw processing steps in logs
+  ☐ Saw verification confidence score
+  ☐ Saw decision (auto-send or escalate)
+  ☐ No errors in logs
+
+CHECK FRONTEND
+  ☐ Opened http://localhost:5173
+  ☐ Went to Conversations tab
+  ☐ Saw incoming message listed
+  ☐ Saw AI response generated
+  ☐ Saw decision (auto-sent or escalated)
+
+================================================================================
+PART 5: PRODUCTION READINESS
+================================================================================
+
+NGROK (If Using)
+  ☐ Understand URL changes on restart
+  ☐ Know how to update Meta if URL changes
+  ☐ This is TEMPORARY - for testing only
+
+CLOUD DEPLOYMENT (If Planning Production)
+  ☐ Chosen platform for permanent deployment
+  ☐ Know deployment process
+  ☐ Know how to get permanent domain
+  ☐ Planned migration timeline
+
+MONITORING
+  ☐ Know how to check backend logs
+  ☐ Know how to view frontend conversations
+  ☐ Know location of data files (conversations.json)
+
+PERFORMANCE
+  ☐ Tested with multiple messages
+  ☐ Confirmed response time (2-4 seconds)
+  ☐ Confirmed language mirroring works
+  ☐ Confirmed escalation rules work
+
+BACKUP PLAN
+  ☐ Know what to do if bot is unresponsive
+  ☐ Know how to restart backend
+  ☐ Know how to check logs for errors
+  ☐ Know how to disable webhook (temporarily)
+
+================================================================================
+PART 6: LAUNCH PREP
+================================================================================
+
+DOCUMENTATION
+  ☐ Shared backend URL with team (if applicable)
+  ☐ Shared webhook status info
+  ☐ Shared monitoring instructions
+  ☐ Shared troubleshooting guide
+
+CUSTOMER COMMUNICATION
+  ☐ Informed customers about new chat option
+  ☐ Posted on website/social media
+  ☐ Shared business WhatsApp number
+  ☐ Explained response times
+
+MONITORING SETUP
+  ☐ Arranged to monitor conversations regularly
+  ☐ Set up alerts (if possible)
+  ☐ Know who checks logs daily
+  ☐ Know escalation process for issues
+
+FEEDBACK COLLECTION
+  ☐ Know how to gather customer feedback
+  ☐ Know how to track auto-response vs escalation rate
+  ☐ Know how to measure response quality
+  ☐ Know how to identify improvement areas
+
+================================================================================
+GO-LIVE STEPS
+================================================================================
+
+1 DAY BEFORE
+  ☐ Run full test suite (all 6 test messages)
+  ☐ Verify all responses correct
+  ☐ Check backend logs clean (no errors)
+  ☐ Verify webhook is verified in Meta
+  ☐ Verify events are enabled
+
+LAUNCH DAY
+  ☐ Backend running and healthy
+  ☐ ngrok running (if using ngrok)
+  ☐ Webhook verified and active
+  ☐ Send one final test message
+  ☐ Confirm you got response
+  ☐ Share your WhatsApp number publicly
+
+LAUNCH + 1 HOUR
+  ☐ Monitor backend logs
+  ☐ Check if messages coming in
+  ☐ Check if responses sending correctly
+  ☐ Have phone nearby to respond if issues
+
+FIRST 24 HOURS
+  ☐ Monitor conversation volume
+  ☐ Check response quality
+  ☐ Look for any error patterns
+  ☐ Adjust escalation rules if needed
+  ☐ Gather initial feedback
+
+ONGOING (Daily)
+  ☐ Check backend is running
+  ☐ Monitor conversation dashboard
+  ☐ Review escalated messages
+  ☐ Respond to escalated cases
+  ☐ Track metrics (auto-response rate, satisfaction)
+
+================================================================================
+TROUBLESHOOTING CHECKLIST (If Something Goes Wrong)
+================================================================================
+
+NO RESPONSES TO MESSAGES
+  ☐ Check backend is running (see "Application startup complete")
+  ☐ Check webhook is verified in Meta (should show green checkmark)
+  ☐ Check events are enabled (messages should be checked)
+  ☐ Check callback URL is exactly right
+  ☐ Monitor ngrok logs: http://127.0.0.1:4040 (if using ngrok)
+  ☐ Check backend logs for errors
+  ☐ Try different test message
+  ☐ Wait a few seconds (processing takes 2-4 seconds)
+  ☐ Send message again
+
+"WEBHOOK VERIFICATION FAILED"
+  ☐ Check callback URL is HTTPS (not HTTP)
+  ☐ Check callback URL matches what's in Meta exactly
+  ☐ Check WHATSAPP_WEBHOOK_VERIFY_TOKEN in .env matches Meta
+  ☐ Restart backend: python -m uvicorn app.main:app --reload --port 8000
+  ☐ Try verification again
+
+"API KEY CONFIGURED: FALSE"
+  ☐ Check .env has WHATSAPP_API_KEY
+  ☐ Check .env has WHATSAPP_PHONE_NUMBER_ID
+  ☐ Check values are not "your-..." placeholders
+  ☐ Restart backend
+  ☐ Try health check again
+
+WRONG RESPONSES
+  ☐ Check if product is in catalog (backend/data/products.json)
+  ☐ Check prices in catalog are current
+  ☐ Review backend logs for verification confidence
+  ☐ If confidence low, may be escalated (check frontend)
+
+NGROK URL CHANGED
+  ☐ Get new URL from ngrok (new Forwarding URL)
+  ☐ Update callback URL in Meta with new URL
+  ☐ Re-verify webhook in Meta
+  ☐ Test new URL with health check
+  ☐ Resend test message
+
+================================================================================
+SIGN OFF
+================================================================================
+
+Congratulations! Your ReplyPilot chatbot is LIVE on WhatsApp! 🎉
+
+Setup Completed By: ____________________
+Date: ____________________
+Backend URL: ____________________
+Verified Working: ☐ Yes ☐ No
+
+Notes:
+________________________________________________________________________________
+________________________________________________________________________________
+________________________________________________________________________________
+
+You're ready to handle customer messages 24/7!
+
+For support, see documentation:
+- STEP_BY_STEP_WHATSAPP_SETUP.txt
+- MAKE_CHATBOT_PUBLIC_WHATSAPP.md
+- WHATSAPP_API_TESTING.md
+
+Happy selling! 🚀

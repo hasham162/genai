@@ -1,0 +1,52 @@
+{
+  "payment_methods": [
+    "Cash on Delivery (COD)",
+    "Bank Transfer",
+    "Jazz Cash",
+    "EasyPaisa"
+  ],
+  "delivery_cities": [
+    {
+      "city": "Islamabad",
+      "charge": 200,
+      "days": 2
+    },
+    {
+      "city": "Rawalpindi",
+      "charge": 200,
+      "days": 2
+    },
+    {
+      "city": "Lahore",
+      "charge": 250,
+      "days": 2
+    },
+    {
+      "city": "Karachi",
+      "charge": 300,
+      "days": 3
+    },
+    {
+      "city": "Peshawar",
+      "charge": 350,
+      "days": 3
+    },
+    {
+      "city": "Quetta",
+      "charge": 400,
+      "days": 4
+    },
+    {
+      "city": "Multan",
+      "charge": 300,
+      "days": 3
+    },
+    {
+      "city": "Faisalabad",
+      "charge": 300,
+      "days": 3
+    }
+  ],
+  "return_policy": "7 days return policy for eligible items. Sale items and customized products are non-returnable. Item must be unused and in original condition with packaging.",
+  "refund_policy": "Refunds will be processed within 5-7 business days after receiving the item back. Refund will be credited to the original payment method."
+}

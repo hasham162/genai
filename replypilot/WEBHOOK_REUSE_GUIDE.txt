@@ -1,0 +1,284 @@
+================================================================================
+WEBHOOK REUSE GUIDE - Quick Reference
+================================================================================
+
+Question: "Do I need a new webhook every time I demo?"
+
+Answer: NO - Configure once, reuse forever. Just update the URL.
+
+================================================================================
+TLDR (Too Long, Didn't Read)
+================================================================================
+
+First Time Ever:
+1. Configure webhook in Meta (5 min) ← Do this ONCE
+2. Start ngrok
+3. Update webhook URL field with ngrok URL
+4. Click Save
+5. Done!
+
+Every Time After:
+1. Start ngrok (get new URL)
+2. Update webhook URL field (paste new URL)
+3. Click Save
+4. Demo!
+
+Time needed after first time: 2-3 minutes
+
+================================================================================
+UNDERSTANDING NGROK URLS
+================================================================================
+
+ngrok creates PUBLIC URLs that change:
+
+Session 1:
+  ngrok http 8000 → https://abc123def456.ngrok.io
+
+Stop ngrok...
+
+Session 2:
+  ngrok http 8000 → https://xyz789uvw234.ngrok.io (DIFFERENT!)
+
+This is NORMAL and EXPECTED.
+
+Webhook URL needs to match current ngrok URL.
+
+================================================================================
+WEBHOOK CONFIGURATION (DO THIS ONCE)
+================================================================================
+
+Location: Meta Business Manager → WhatsApp → Settings → Configuration
+
+Fields to fill:
+1. Callback URL
+2. Verify Token
+
+What You Do:
+1. Leave callback URL EMPTY for now
+2. Verify Token: replypilot_webhook_token_2024
+3. SAVE
+
+Then when you have ngrok running:
+1. Add callback URL: https://your-ngrok-url/api/whatsapp/webhook
+2. Click "Verify and Save"
+3. Wait for green checkmark
+
+That's it. Webhook is now CONFIGURED.
+
+================================================================================
+HOW TO REUSE WEBHOOK (What Changes)
+================================================================================
+
+NEVER changes:
+  • Webhook configuration itself (stays configured forever)
+  • Verify token (stays same unless you change it)
+  • Integration between Meta and your backend
+
+CHANGES each time:
+  • ngrok URL (different each session)
+  • Therefore: Callback URL field (you update it)
+
+What you update:
+  Just the callback URL field in Meta webhook settings.
+  
+Example:
+  First time: https://abc123.ngrok.io/api/whatsapp/webhook
+  Second time: https://def456.ngrok.io/api/whatsapp/webhook (UPDATED)
+  Third time: https://ghi789.ngrok.io/api/whatsapp/webhook (UPDATED)
+
+Total time per update: 30-60 seconds
+
+================================================================================
+STEP-BY-STEP FOR EACH DEMO
+================================================================================
+
+BEFORE YOU START:
+
+Demo #1:
+  1. Start ngrok: ngrok http 8000
+  2. Copy ngrok URL (e.g., https://abc123.ngrok.io)
+  3. Open Meta Business Manager
+  4. Go to Webhooks → Configure
+  5. Fill: Callback URL: https://abc123.ngrok.io/api/whatsapp/webhook
+  6. Fill: Verify Token: replypilot_webhook_token_2024
+  7. Click "Verify and Save"
+  8. Wait for green checkmark ✓
+  9. Now webhook is ACTIVE
+  10. Ready to demo!
+
+AFTER STOPPING ngrok (maybe hours or days later):
+
+Demo #2:
+  1. Start ngrok AGAIN: ngrok http 8000
+  2. Copy NEW ngrok URL (e.g., https://def456.ngrok.io) ← DIFFERENT!
+  3. Open Meta Business Manager (webhook already there)
+  4. Go to Webhooks → Find callback URL field
+  5. DELETE old URL
+  6. PASTE new URL: https://def456.ngrok.io/api/whatsapp/webhook
+  7. Click "Verify and Save"
+  8. Wait for green checkmark ✓
+  9. Ready to demo!
+
+Demo #3, #4, #5, etc.:
+  Same as Demo #2 (just update the URL each time)
+
+================================================================================
+WHAT YOU DON'T NEED TO DO
+================================================================================
+
+You DON'T need to:
+  ✗ Create new webhook (reuse existing one)
+  ✗ Verify token again (stays same)
+  ✗ Configure settings again (already done)
+  ✗ Reconfigure in Meta (already done)
+  ✗ Change backend code (no changes needed)
+  ✗ Reinstall ngrok (keep it installed)
+
+You ONLY need to:
+  ✓ Start ngrok (new session, new URL)
+  ✓ Update callback URL field in Meta
+  ✓ Save
+
+That's literally it!
+
+================================================================================
+COMPARING: Webhook vs ngrok URL
+================================================================================
+
+WEBHOOK (in Meta):
+  • Like a permanent mailbox at Meta
+  • Configured once
+  • Stays configured forever
+  • Used to route messages to YOUR backend
+
+NGROK URL:
+  • Like the address of your apartment
+  • Changes every time ngrok starts
+  • You need to tell Meta: "New address!"
+  • But the mailbox (webhook) is still the same
+
+Analogy:
+  Webhook = "Send me mail"
+  ngrok URL = "My new address is..."
+  
+Every time you move (restart ngrok), you tell Meta your new address.
+The mailbox (webhook) stays the same.
+
+================================================================================
+QUICK CHECKLIST FOR EACH DEMO
+================================================================================
+
+Before Starting:
+  ☐ ngrok installed
+  ☐ backend/.env has WhatsApp credentials
+  ☐ Backend can start: python -m uvicorn app.main:app --reload --port 8000
+  ☐ Frontend can start: cd frontend && npm run dev
+
+5 Minutes Before Demo:
+  ☐ Terminal 1: Start backend (python -m uvicorn...)
+  ☐ Terminal 2: Start frontend (npm run dev)
+  ☐ Terminal 3: Start ngrok (ngrok http 8000)
+  ☐ Copy ngrok URL from Terminal 3
+
+During Demo Setup (If new ngrok URL):
+  ☐ Open Meta Business Manager
+  ☐ Go to Webhooks
+  ☐ Update Callback URL with new ngrok URL
+  ☐ Click "Verify and Save"
+  ☐ Wait for green checkmark
+  ☐ Browser: http://localhost:5173 ready
+  ☐ Phone: WhatsApp open
+  ☐ Terminal 1 visible (logs)
+  ☐ START DEMO!
+
+================================================================================
+TIMING
+================================================================================
+
+First Setup Ever:
+  Configuration setup: 5 minutes
+  ngrok + test: 2 minutes
+  Total: ~7 minutes
+
+Each Demo After That:
+  Start ngrok: 10 seconds
+  Copy URL: 10 seconds
+  Update webhook: 1-2 minutes
+  Test: 1 minute
+  Total: ~3-4 minutes
+
+Demo itself: ~10 minutes
+
+Total per demo (after first): ~13-14 minutes
+
+================================================================================
+IF SOMETHING GOES WRONG
+================================================================================
+
+"Webhook verification failed"
+  → Check callback URL is HTTPS (not HTTP)
+  → Check ngrok URL is correct (copy-paste from Terminal 3)
+  → Check token is exactly: replypilot_webhook_token_2024
+  → Try again
+
+"Webhook shows verified but messages not received"
+  → Check events are enabled (messages checkbox)
+  → Check ngrok is still running
+  → Check backend is still running
+  → Send test message
+
+"ngrok URL is not working"
+  → Check it starts with https:// (not http://)
+  → Check no typos in URL
+  → Try restarting ngrok
+  → If keeps failing, restart everything
+
+"Need to demo again soon"
+  → Keep ngrok running (don't stop it)
+  → Webhook will stay working the whole time
+  → No updates needed until ngrok stops
+
+================================================================================
+PRODUCTION: Permanent Solution
+================================================================================
+
+If you want webhook to NEVER change:
+
+Option 1: Use paid ngrok
+  • Sign up for paid ngrok account ($5-10/month)
+  • Get permanent static URL
+  • Never changes, never update webhook again
+
+Option 2: Deploy to cloud
+  • Heroku: Deploy once, URL is permanent
+  • AWS/GCP: Deploy once, domain is permanent
+  • No more ngrok, no more URL updates
+  • Cost: ~$5-20/month
+
+For now: ngrok free works fine for demos!
+
+================================================================================
+FINAL ANSWER
+================================================================================
+
+Q: "Do I need a new webhook every time?"
+A: NO
+
+Q: "Do I need a new ngrok command every time?"
+A: YES, but it's just: ngrok http 8000
+
+Q: "Do I need to reconfigure in Meta?"
+A: NO, just update the URL field (2 min)
+
+Q: "Will it work for multiple demos?"
+A: YES, perfectly
+
+Q: "Can I reuse webhook forever?"
+A: YES, indefinitely
+
+Q: "How long to set up for Demo #2?"
+A: ~3-4 minutes
+
+You're all set! 🚀
+
+================================================================================

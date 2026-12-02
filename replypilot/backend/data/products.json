@@ -1,0 +1,193 @@
+[
+  {
+    "id": "PROD-001",
+    "name": "Classic Black Shirt",
+    "category": "Shirts",
+    "description": "Timeless black formal shirt, perfect for office and casual wear",
+    "price": 2499,
+    "sizes": ["S", "M", "L", "XL"],
+    "colors": ["Black", "White"],
+    "stock_by_size": {
+      "S": 3,
+      "M": 7,
+      "L": 2,
+      "XL": 0
+    },
+    "stock_by_color": {
+      "Black": 10,
+      "White": 2
+    }
+  },
+  {
+    "id": "PROD-002",
+    "name": "White Formal Shirt",
+    "category": "Shirts",
+    "description": "Elegant white shirt for formal occasions",
+    "price": 2299,
+    "sizes": ["S", "M", "L", "XL"],
+    "colors": ["White"],
+    "stock_by_size": {
+      "S": 5,
+      "M": 4,
+      "L": 6,
+      "XL": 2
+    },
+    "stock_by_color": {
+      "White": 17
+    }
+  },
+  {
+    "id": "PROD-003",
+    "name": "Summer Kurta",
+    "category": "Traditional",
+    "description": "Light cotton summer kurta in various colors",
+    "price": 1999,
+    "sizes": ["S", "M", "L", "XL"],
+    "colors": ["Blue", "Green", "White"],
+    "stock_by_size": {
+      "S": 8,
+      "M": 10,
+      "L": 5,
+      "XL": 3
+    },
+    "stock_by_color": {
+      "Blue": 10,
+      "Green": 8,
+      "White": 8
+    }
+  },
+  {
+    "id": "PROD-004",
+    "name": "Denim Jeans",
+    "category": "Bottom Wear",
+    "description": "Classic denim jeans with comfortable fit",
+    "price": 3499,
+    "sizes": ["28", "30", "32", "34", "36"],
+    "colors": ["Dark Blue", "Light Blue", "Black"],
+    "stock_by_size": {
+      "28": 4,
+      "30": 6,
+      "32": 8,
+      "34": 5,
+      "36": 2
+    },
+    "stock_by_color": {
+      "Dark Blue": 15,
+      "Light Blue": 5,
+      "Black": 5
+    }
+  },
+  {
+    "id": "PROD-005",
+    "name": "Embroidered Dupatta",
+    "category": "Accessories",
+    "description": "Beautiful embroidered dupatta with traditional designs",
+    "price": 1299,
+    "sizes": ["One Size"],
+    "colors": ["Red", "Green", "Blue", "Purple"],
+    "stock_by_size": {
+      "One Size": 25
+    },
+    "stock_by_color": {
+      "Red": 8,
+      "Green": 6,
+      "Blue": 5,
+      "Purple": 6
+    }
+  },
+  {
+    "id": "PROD-006",
+    "name": "Silk Dupatta",
+    "category": "Accessories",
+    "description": "Premium silk dupatta with elegant finish",
+    "price": 1999,
+    "sizes": ["One Size"],
+    "colors": ["Gold", "Silver", "Maroon"],
+    "stock_by_size": {
+      "One Size": 15
+    },
+    "stock_by_color": {
+      "Gold": 5,
+      "Silver": 5,
+      "Maroon": 5
+    }
+  },
+  {
+    "id": "PROD-007",
+    "name": "Lawn Three Piece",
+    "category": "Traditional",
+    "description": "Complete lawn dress with matching dupatta and trousers",
+    "price": 4999,
+    "sizes": ["S", "M", "L", "XL"],
+    "colors": ["Peach", "Lavender", "Sage"],
+    "stock_by_size": {
+      "S": 2,
+      "M": 4,
+      "L": 3,
+      "XL": 1
+    },
+    "stock_by_color": {
+      "Peach": 4,
+      "Lavender": 3,
+      "Sage": 3
+    }
+  },
+  {
+    "id": "PROD-008",
+    "name": "Cotton T-Shirt",
+    "category": "Shirts",
+    "description": "Comfortable cotton t-shirt for everyday wear",
+    "price": 999,
+    "sizes": ["S", "M", "L", "XL"],
+    "colors": ["Black", "White", "Grey"],
+    "stock_by_size": {
+      "S": 12,
+      "M": 15,
+      "L": 10,
+      "XL": 8
+    },
+    "stock_by_color": {
+      "Black": 18,
+      "White": 15,
+      "Grey": 12
+    }
+  },
+  {
+    "id": "PROD-009",
+    "name": "Formal Trousers",
+    "category": "Bottom Wear",
+    "description": "Professional formal trousers for work and formal events",
+    "price": 2799,
+    "sizes": ["28", "30", "32", "34", "36"],
+    "colors": ["Black", "Grey", "Navy"],
+    "stock_by_size": {
+      "28": 3,
+      "30": 5,
+      "32": 7,
+      "34": 4,
+      "36": 2
+    },
+    "stock_by_color": {
+      "Black": 10,
+      "Grey": 7,
+      "Navy": 4
+    }
+  },
+  {
+    "id": "PROD-010",
+    "name": "Wool Shawl",
+    "category": "Accessories",
+    "description": "Warm wool shawl for winter season",
+    "price": 1899,
+    "sizes": ["One Size"],
+    "colors": ["Cream", "Brown", "Grey"],
+    "stock_by_size": {
+      "One Size": 12
+    },
+    "stock_by_color": {
+      "Cream": 4,
+      "Brown": 4,
+      "Grey": 4
+    }
+  }
+]

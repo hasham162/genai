@@ -1,0 +1,356 @@
+================================================================================
+HOW TO TEST YOUR WHATSAPP INTEGRATION
+================================================================================
+
+You have multiple ways to test your WhatsApp integration without needing a 
+real WhatsApp message. Choose the method that works best for you.
+
+================================================================================
+QUICKEST METHOD (60 seconds)
+================================================================================
+
+Option A: Windows Command Line
+1. Open Command Prompt or PowerShell
+2. Run: test_whatsapp.bat
+3. Watch the output - each test will show results
+
+Option B: Mac/Linux Terminal
+1. Open Terminal
+2. Run: bash test_whatsapp_commands.sh
+3. Watch the output - each test will show results
+
+That's it! The tests will:
+- Check health
+- Send 6 simulated messages
+- Show results for each
+- Display response status
+
+================================================================================
+MANUAL TESTING (If you prefer copy & paste)
+================================================================================
+
+TEST 1: Health Check
+--------------------
+Command:
+curl http://localhost:8000/api/whatsapp/health
+
+Expected Response:
+{
+  "status": "healthy",
+  "api_key_configured": true,
+  "phone_number_id_configured": true,
+  "message": "WhatsApp integration ready"
+}
+
+
+TEST 2: Availability Query
+--------------------------
+Simulates: "bhai black shirt M available hai?"
+
+Command:
+curl -X POST http://localhost:8000/api/whatsapp/webhook \
+  -H "Content-Type: application/json" \
+  -d '{
+    "object": "whatsapp_business_account",
+    "entry": [{
+      "id": "123456",
+      "changes": [{
+        "value": {
+          "messaging_product": "whatsapp",
+          "messages": [{
+            "from": "923001234567",
+            "id": "wamid.test",
+            "timestamp": "1234567890",
+            "type": "text",
+            "text": {"body": "bhai black shirt M available hai?"}
+          }],
+          "contacts": [{
+            "profile": {"name": "Ahmed"},
+            "wa_id": "923001234567"
+          }]
+        }
+      }]
+    }]
+  }'
+
+Expected Response:
+{"status": "ok"}
+
+What Happens Behind Scenes:
+- AI understands: availability query for black shirt size M
+- Retrieves: Black shirt from catalog
+- Gets: Stock (7), Price (2499)
+- Generates: Response in Urdu/English mix
+- Verifies: All facts correct
+- Sends: Auto-response (safe & high confidence)
+
+
+TEST 3: Price Query
+-------------------
+Simulates: "black shirt kitni hai?"
+
+Command:
+curl -X POST http://localhost:8000/api/whatsapp/webhook \
+  -H "Content-Type: application/json" \
+  -d '{
+    "object": "whatsapp_business_account",
+    "entry": [{
+      "changes": [{
+        "value": {
+          "messaging_product": "whatsapp",
+          "messages": [{
+            "from": "923001234567",
+            "id": "wamid.test",
+            "timestamp": "1234567890",
+            "type": "text",
+            "text": {"body": "black shirt kitni hai?"}
+          }],
+          "contacts": [{
+            "profile": {"name": "Hassan"},
+            "wa_id": "923001234567"
+          }]
+        }
+      }]
+    }]
+  }'
+
+Expected Response:
+{"status": "ok"}
+
+
+TEST 4: Delivery Query
+----------------------
+Simulates: "Islamabad mein delivery kitnay din mein?"
+
+Command:
+curl -X POST http://localhost:8000/api/whatsapp/webhook \
+  -H "Content-Type: application/json" \
+  -d '{
+    "object": "whatsapp_business_account",
+    "entry": [{
+      "changes": [{
+        "value": {
+          "messaging_product": "whatsapp",
+          "messages": [{
+            "from": "923001234567",
+            "id": "wamid.test",
+            "timestamp": "1234567890",
+            "type": "text",
+            "text": {"body": "Islamabad mein delivery kitnay din mein?"}
+          }],
+          "contacts": [{
+            "profile": {"name": "Fatima"},
+            "wa_id": "923001234567"
+          }]
+        }
+      }]
+    }]
+  }'
+
+Expected Response:
+{"status": "ok"}
+
+
+TEST 5: HIGH-RISK - Negotiation
+--------------------------------
+Simulates: "50% discount de do"
+Expected: Message escalates to seller (NOT auto-sent)
+
+Command:
+curl -X POST http://localhost:8000/api/whatsapp/webhook \
+  -H "Content-Type: application/json" \
+  -d '{
+    "object": "whatsapp_business_account",
+    "entry": [{
+      "changes": [{
+        "value": {
+          "messaging_product": "whatsapp",
+          "messages": [{
+            "from": "923001234567",
+            "id": "wamid.test",
+            "timestamp": "1234567890",
+            "type": "text",
+            "text": {"body": "50% discount de do"}
+          }],
+          "contacts": [{
+            "profile": {"name": "Ali"},
+            "wa_id": "923001234567"
+          }]
+        }
+      }]
+    }]
+  }'
+
+Expected Response:
+{"status": "ok"}
+
+What Happens Behind Scenes:
+- AI detects: High-risk intent (negotiation)
+- Decision: ESCALATE to seller
+- Result: Message NOT auto-sent, queued for seller review
+
+
+TEST 6: HIGH-RISK - Complaint
+------------------------------
+Simulates: "product damaged hai, refund chahiye"
+Expected: Message escalates to seller (NOT auto-sent)
+
+Command:
+curl -X POST http://localhost:8000/api/whatsapp/webhook \
+  -H "Content-Type: application/json" \
+  -d '{
+    "object": "whatsapp_business_account",
+    "entry": [{
+      "changes": [{
+        "value": {
+          "messaging_product": "whatsapp",
+          "messages": [{
+            "from": "923001234567",
+            "id": "wamid.test",
+            "timestamp": "1234567890",
+            "type": "text",
+            "text": {"body": "product damaged hai, refund chahiye"}
+          }],
+          "contacts": [{
+            "profile": {"name": "Zainab"},
+            "wa_id": "923001234567"
+          }]
+        }
+      }]
+    }]
+  }'
+
+Expected Response:
+{"status": "ok"}
+
+What Happens Behind Scenes:
+- AI detects: High-risk intents (complaint + refund)
+- Decision: ESCALATE to seller
+- Result: Message NOT auto-sent, queued for seller review
+
+================================================================================
+WHAT TO EXPECT
+================================================================================
+
+All tests should return: {"status": "ok"}
+
+This means:
+✅ Backend received the webhook
+✅ Message was processed
+✅ Response was sent (or escalated)
+✅ No errors
+
+If you get an error:
+❌ Check backend is running (port 8000)
+❌ Check .env has valid credentials
+❌ Check firewall isn't blocking localhost
+
+================================================================================
+SEEING THE RESULTS
+================================================================================
+
+After running tests, you can see results in:
+
+1. BACKEND LOGS
+   - Terminal where backend is running
+   - Look for "INFO:app.api.whatsapp:..." lines
+   - Shows processing steps
+
+2. FRONTEND CONVERSATIONS
+   - Open: http://localhost:5173
+   - Go to "Conversations" tab
+   - See all processed messages
+   - View AI responses
+   - See if escalated or auto-sent
+
+3. CHECK DATA FILES
+   Location: backend/data/conversations.json
+   Contains all processed messages and responses
+
+================================================================================
+UNDERSTANDING RESULTS
+================================================================================
+
+For Normal Messages (Test 2-4):
+Expected Decision: AUTO_SEND ✅
+- Confidence >= 80%
+- Low-risk intent
+- Response sent to customer automatically
+
+For High-Risk Messages (Test 5-6):
+Expected Decision: ESCALATED ⚠️
+- Intent is complaint, refund, or negotiation
+- Response NOT sent automatically
+- Queued for seller review
+
+================================================================================
+NEXT STEPS
+================================================================================
+
+1. Run Tests (choose method above)
+2. Check Results (backend logs + frontend)
+3. Try Real Messages (optional):
+   - Use ngrok to expose localhost
+   - Configure webhook in Meta
+   - Send real WhatsApp messages
+4. Deploy to Production (when ready)
+
+================================================================================
+TROUBLESHOOTING
+================================================================================
+
+Problem: "Connection refused"
+Solution: Make sure backend is running
+  python -m uvicorn app.main:app --reload --port 8000
+
+Problem: "api_key_configured: false"
+Solution: Restart backend (needs to reload .env)
+  Stop current backend and start again
+
+Problem: Tests run but frontend shows nothing
+Solution: 
+  1. Refresh frontend page
+  2. Check backend logs for errors
+  3. Verify .env credentials are correct
+
+Problem: "Failed to send WhatsApp message" (from real API test)
+Solution:
+  1. Check phone number format (must be +country code)
+  2. Check API key is valid
+  3. Check daily message quota
+
+================================================================================
+FILES INCLUDED
+================================================================================
+
+For Testing:
+- test_whatsapp.bat          (Windows batch script)
+- test_whatsapp_commands.sh  (Mac/Linux shell script)
+- WHATSAPP_API_TESTING.md    (Detailed testing guide)
+- HOW_TO_TEST_WHATSAPP.txt   (This file)
+
+For Reference:
+- WHATSAPP_INTEGRATION.md         (Complete setup guide)
+- WHATSAPP_SETUP_QUICK_START.md   (Quick reference)
+- WHATSAPP_COMPLETE.txt           (Implementation summary)
+
+================================================================================
+QUICK REFERENCE
+================================================================================
+
+Backend Running? ............... python -m uvicorn app.main:app --reload --port 8000
+Frontend Running? .............. npm run dev (in frontend directory)
+Check Health ................... curl http://localhost:8000/api/whatsapp/health
+Run All Tests .................. test_whatsapp.bat (Windows) or bash test_whatsapp_commands.sh (Mac/Linux)
+View Conversations ............. http://localhost:5173 → Conversations tab
+Backend Logs ................... Check terminal where backend is running
+
+================================================================================
+YOU'RE READY TO TEST!
+================================================================================
+
+Your WhatsApp integration is configured and ready for testing.
+
+Next Step: Choose testing method above and run it! 🚀
+
+Questions? See WHATSAPP_API_TESTING.md for more options and details.
